@@ -16,6 +16,10 @@
 #
 # Authors: Junyeong Jeong, Jeonggeun Lim, Gilbert
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import math
 import sys
 
